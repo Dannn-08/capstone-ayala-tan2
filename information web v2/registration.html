@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Youth Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <script>layout('youth-dashboard','Youth User Dashboard')</script>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="profile-header">
+          <div class="profile-photo">YR</div>
+          <div>
+            <span class="eyebrow">Youth Resident Profile</span>
+            <h2>Youth Resident</h2>
+            <p class="muted">Barangay Bukal, Pagbilao, Quezon</p>
+            <span class="badge success">Active Account</span>
+          </div>
+        </div>
+
+        <br>
+        <p><strong>Profile Completion</strong> <span style="float:right">82%</span></p>
+        <div class="progress"><span style="width:82%"></span></div>
+
+        <div class="quick-actions">
+          <a class="btn btn-primary" href="profile.html">Update Profile</a>
+          <a class="btn btn-outline" href="registration.html">Complete Registration</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Youth Participation Status</h3>
+        <p class="muted">Your record is included in SK planning and youth program analytics.</p>
+
+        <div class="grid grid-2">
+          <div class="stat">
+            <div>
+              <h3>Activities Joined</h3>
+              <strong>4</strong>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div>
+              <h3>Volunteer Hours</h3>
+              <strong>18</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="section-title">
+          <h3>Announcements</h3>
+          <span class="badge blue">SK Updates</span>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>Leadership training orientation will be held this Saturday.</p>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>Scholarship profiling update is now open for youth residents.</p>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>Sports league registration deadline is May 30, 2026.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <h3>Upcoming Events</h3>
+          <a href="#">View calendar</a>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p><strong>Clean-up Drive</strong><br><span class="muted">May 25, 2026 · Barangay Hall</span></p>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p><strong>Youth Assembly</strong><br><span class="muted">June 02, 2026 · Covered Court</span></p>
+        </div>
+      </div>
+    </div>
+
+    <script>closeLayout()</script>
+  </div>
+</body>
+</html>

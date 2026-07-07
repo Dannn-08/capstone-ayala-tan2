@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Audit Trail</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <script>layout('audit','Audit Trail')</script>
+
+    <div class="card">
+      <div class="section-title">
+        <div>
+          <h2>User Activity Logs</h2>
+          <p class="muted">Secure monitoring of login activity, record updates, report exports, and account changes.</p>
+        </div>
+        <span class="badge success">Protected Logs</span>
+      </div>
+
+      <div class="filters">
+        <input onkeyup="filterTable(this.value)" placeholder="Search activity logs...">
+
+        <select>
+          <option>All Modules</option>
+          <option>Authentication</option>
+          <option>Youth Directory</option>
+          <option>Reports</option>
+          <option>User Management</option>
+        </select>
+
+        <button class="btn btn-soft">Refresh Logs</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Timestamp</th>
+              <th>User</th>
+              <th>Action History</th>
+              <th>Module</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+
+          <tbody id="youthRows">
+            <script>document.write(auditRows())</script>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script>closeLayout()</script>
+  </div>
+</body>
+</html>

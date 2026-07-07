@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login | Bukal Youth Information System</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body class="login-body">
+  <section class="login-card">
+    <div class="login-info">
+      <div class="seal-row">
+        <div class="seal">BB</div>
+        <div class="seal sk">SK</div>
+      </div>
+
+      <span class="eyebrow">Barangay Bukal, Pagbilao, Quezon</span>
+      <h1>Web-Based Youth Information System with Data Analytics</h1>
+      <p>A secure cloud-based platform for youth registration, centralized profiling, reporting, analytics, and SK decision support.</p>
+
+      <div class="trust-list">
+        <div>☁ Firebase Cloud Database Appearance</div>
+        <div>🔐 Role-Based Access Control</div>
+        <div>📊 Real-time Youth Analytics Dashboard</div>
+      </div>
+    </div>
+
+    <div class="login-form">
+      <span class="eyebrow">Secure Access Portal</span>
+      <h2>Sign in to your account</h2>
+      <p class="muted">Demo credentials: <strong>admin / bukal2026</strong> or <strong>youth / bukal2026</strong></p>
+
+      <form onsubmit="login(event)">
+        <div class="role-toggle">
+          <label><input type="radio" name="role" value="Admin" checked> Admin / SK Official</label>
+          <label><input type="radio" name="role" value="Youth User"> Youth User</label>
+        </div>
+
+        <div class="field">
+          <label>Username</label>
+          <input id="username" required placeholder="Enter username">
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input id="password" type="password" required placeholder="Enter password">
+        </div>
+
+        <div class="top-link">
+          <label><input type="checkbox"> Keep me signed in</label>
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <p id="loginError" class="badge warn" style="display:none">Invalid username or password.</p>
+
+        <button class="btn btn-primary full" type="submit">Login Securely</button>
+        <p class="footer-note">Protected session, audit logging, and Firebase authentication simulation enabled.</p>
+      </form>
+    </div>
+  </section>
+</body>
+</html>

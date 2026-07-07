@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>User Management</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <script>layout('users','User Management')</script>
+
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Add System User</h3>
+
+        <form onsubmit="addUser(event)">
+          <div class="field">
+            <label>Name</label>
+            <input name="name" required placeholder="Full name">
+          </div>
+
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="user@email.com">
+          </div>
+
+          <div class="field">
+            <label>Assign Role</label>
+            <select name="role">
+              <option>Admin</option>
+              <option>Staff</option>
+              <option>Youth User</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary full">Add User</button>
+        </form>
+
+        <p class="footer-note">User accounts simulate Firebase Authentication role permissions.</p>
+      </div>
+
+      <div class="card" style="grid-column:span 2">
+        <div class="section-title">
+          <h3>Admin and Staff Management</h3>
+          <span class="badge blue">RBAC</span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Permission Settings</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <script>document.write(userRows())</script>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <br>
+
+    <div class="card">
+      <h3>Permission Matrix</h3>
+
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Module</th>
+              <th>Admin</th>
+              <th>Barangay Staff</th>
+              <th>Youth User</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Dashboard Analytics</td>
+              <td>Full Access</td>
+              <td>View Only</td>
+              <td>Limited</td>
+            </tr>
+
+            <tr>
+              <td>Youth Directory</td>
+              <td>Create, Read, Update, Delete</td>
+              <td>Create, Read, Update</td>
+              <td>Own Profile Only</td>
+            </tr>
+
+            <tr>
+              <td>Reports</td>
+              <td>Generate / Download</td>
+              <td>Generate</td>
+              <td>Own Record</td>
+            </tr>
+
+            <tr>
+              <td>Audit Trail</td>
+              <td>Full Access</td>
+              <td>No Access</td>
+              <td>No Access</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script>closeLayout()</script>
+  </div>
+</body>
+</html>

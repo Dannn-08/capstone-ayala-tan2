@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <script>layout('admin-dashboard','Admin Dashboard')</script>
+
+    <section class="hero-panel">
+      <span class="eyebrow" style="color:#BBD7F6">Welcome, SK Administrator</span>
+      <h2>Barangay Bukal Youth Data Command Center</h2>
+      <p>Monitor registration volume, demographic trends, civic participation, and youth program readiness in one centralized cloud dashboard.</p>
+
+      <div class="quick-actions">
+        <a class="btn btn-soft" href="registration.html">+ Register Youth</a>
+        <a class="btn btn-soft" href="reports.html">Generate Report</a>
+        <a class="btn btn-soft" href="directory.html">View Directory</a>
+      </div>
+    </section>
+
+    <br>
+    <script>document.write(statCards())</script>
+    <br>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="section-title">
+          <h3>Gender Distribution</h3>
+          <span class="badge blue">Live</span>
+        </div>
+        <canvas id="genderChart"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <h3>Registration Trend</h3>
+          <span class="badge success">Firebase Sync</span>
+        </div>
+        <canvas id="trendChart"></canvas>
+      </div>
+    </div>
+
+    <br>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="section-title">
+          <h3>Recent Activities</h3>
+          <a href="audit.html">View all</a>
+        </div>
+
+        <div class="activity">
+          <span class="dot"></span>
+          <div>
+            <strong>New youth profile submitted</strong>
+            <p class="muted">Pending verification by barangay staff</p>
+          </div>
+        </div>
+
+        <div class="activity">
+          <span class="dot"></span>
+          <div>
+            <strong>Analytics report generated</strong>
+            <p class="muted">Monthly SK planning report</p>
+          </div>
+        </div>
+
+        <div class="activity">
+          <span class="dot"></span>
+          <div>
+            <strong>User account activated</strong>
+            <p class="muted">Staff account permission updated</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <h3>Notifications</h3>
+          <span class="badge warn">3 New</span>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>18 records need verification before final report generation.</p>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>Youth Assembly attendance monitoring is open.</p>
+        </div>
+
+        <div class="announcement">
+          <span class="dot"></span>
+          <p>Cloud backup completed successfully.</p>
+        </div>
+      </div>
+    </div>
+
+    <script>closeLayout(); renderCharts()</script>
+  </div>
+</body>
+</html>

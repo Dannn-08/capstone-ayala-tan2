@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reports Generation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <script>layout('reports','Reports Generation')</script>
+
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Report Filters</h3>
+
+        <div class="field">
+          <label>From</label>
+          <input type="date" value="2026-05-01">
+        </div>
+
+        <div class="field">
+          <label>To</label>
+          <input type="date" value="2026-05-20">
+        </div>
+
+        <div class="field">
+          <label>Report Type</label>
+          <select>
+            <option>Complete Youth Profiling Report</option>
+            <option>Demographic Report</option>
+            <option>Voter Analytics Report</option>
+            <option>Education and Employment Report</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" onclick="printReport()">Generate PDF / Print</button>
+          <button class="btn btn-outline" onclick="exportCSV()">Generate Excel</button>
+        </div>
+      </div>
+
+      <div class="card" style="grid-column:span 2">
+        <div class="report-preview">
+          <div class="report-head">
+            <div>
+              <strong>Republic of the Philippines</strong><br>
+              Province of Quezon · Municipality of Pagbilao<br>
+              <strong>Barangay Bukal - Sangguniang Kabataan</strong>
+            </div>
+
+            <div>
+              <span class="badge blue">Official Report Preview</span>
+            </div>
+          </div>
+
+          <h2>Youth Information and Analytics Report</h2>
+          <p class="muted">Reporting Period: May 01, 2026 - May 20, 2026</p>
+
+          <script>document.write(statCards())</script>
+
+          <br>
+
+          <h3>Analytics Summary</h3>
+          <p>This report provides a consolidated overview of youth registrations, demographic distribution, voter participation, education status, employment status, and program interest mapping for Barangay Bukal.</p>
+
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Finding</th>
+                <th>Planning Use</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Education</td>
+                <td>Senior High and College youth are the largest segments.</td>
+                <td>Scholarship and career guidance planning.</td>
+              </tr>
+
+              <tr>
+                <td>Employment</td>
+                <td>Student and unemployed youth need targeted support.</td>
+                <td>Skills training and job referral programs.</td>
+              </tr>
+
+              <tr>
+                <td>Hobbies</td>
+                <td>Sports and digital interests are common.</td>
+                <td>Sports leagues and digital literacy activities.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="actions" style="margin-top:16px">
+            <button class="btn btn-primary" onclick="printReport()">Print Report</button>
+            <button class="btn btn-outline" onclick="exportCSV()">Download Excel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>closeLayout()</script>
+  </div>
+</body>
+</html>
